@@ -1,0 +1,6 @@
+{
+  "name": "Blink",
+  "description": "Live neighbourhood power tracker using precise GPS location, confirmation-protected outage reporting, and Google Maps.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
